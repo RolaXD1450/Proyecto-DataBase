@@ -1,0 +1,246 @@
+/*
+Created on : 28 jun. 2026, 11:19:57 p. m.
+Author     : ARIANNA01
+*/
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+body {
+    background:#F8FAFC;
+}
+.contenedor {
+    width:90%;
+    margin:40px auto;
+}
+.contenido-pago {
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:30px;
+    align-items:start;
+}
+.datos {
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+}
+.card,
+.resumen {
+    background:white;
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+.card h2,
+.resumen h2 {
+    margin-bottom:20px;
+    color:#333;
+}
+.card p {
+    color:#666;
+    margin-bottom:8px;
+}
+.card label {
+    display:block;
+    padding:12px 0;
+    cursor:pointer;
+    font-size:16px;
+}
+.card input[type="radio"] {
+    margin-right:10px;
+}
+.resumen p {
+    margin:12px 0;
+    color:#555;
+}
+.resumen hr {
+    margin:18px 0;
+}
+.resumen h3 {
+    color:#22C55E;
+    margin-bottom:25px;
+}
+.btn-confirmar {
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:12px;
+    background:#22C55E;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
+}
+.btn-confirmar:hover {
+    background:#16A34A;
+}
+.card {
+    background:white;
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    margin-bottom:25px;
+}
+.datos {
+    display:flex;
+    flex-direction:column;
+}
+.card:last-child {
+    padding-bottom:15px;
+}
+.datos-pago {
+    margin-top:25px;
+}
+.datos-pago h3 {
+    margin-bottom:20px;
+    color:#333;
+}
+.datos-pago input {
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    font-size:15px;
+}
+.fila {
+    display:flex;
+    gap:15px;
+}
+.fila input {
+    flex:1;
+}
+.oculto {
+    display:none;
+}
+.nota {
+    color:#666;
+    font-size:14px;
+    margin-top:10px;
+}
+.volver {
+    width:90%;
+    margin:25px auto 0;
+}
+.volver a {
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    text-decoration:none;
+    color:#22C55E;
+    font-size:17px;
+    font-weight:600;
+    transition:.3s;
+}
+.volver a:hover {
+    color:#16A34A;
+    transform:translateX(-5px);
+}
+.btn-direccion {
+    display:inline-block;
+    margin-top:15px;
+    background:#22C55E;
+    color:white;
+    text-decoration:none;
+    padding:12px 18px;
+    border-radius:10px;
+    font-weight:600;
+    transition:.3s;
+}
+.btn-direccion:hover {
+    background:#16A34A;
+}
+.direccion-item {
+    display:block;
+    border:2px solid #E5E7EB;
+    border-radius:12px;
+    padding:16px;
+    margin-bottom:15px;
+    cursor:pointer;
+    transition:.3s;
+}
+.direccion-item:hover {
+    border-color:#22C55E;
+    background:#F9FFFB;
+}
+.direccion-item input {
+    margin-right:10px;
+}
+.contenedor {
+    width: min(1120px, 92%);
+    margin: 28px auto 62px;
+}
+.volver {
+    width: min(1120px, 92%);
+    margin-top: 24px;
+}
+.volver a {
+    color: var(--forest);
+    font-size: 14px;
+}
+.contenido-pago {
+    grid-template-columns: minmax(0, 1.65fr) minmax(280px, .75fr);
+    gap: 22px;
+}
+.card, .resumen {
+    border: 1px solid var(--line);
+    border-radius: 13px;
+    box-shadow: none;
+    background: var(--paper);
+}
+.card {
+    padding: 24px;
+    margin-bottom: 16px;
+}
+.card h2, .resumen h2 {
+    font-size: 20px;
+    color: var(--ink);
+}
+.direccion-item {
+    border-color: var(--line);
+    border-radius: 9px;
+    padding: 14px;
+}
+.direccion-item:hover {
+    border-color: var(--forest);
+    background: #f4f8f2;
+}
+.datos-pago input {
+    border-color: #d9d4cb;
+    border-radius: 8px;
+}
+.btn-direccion {
+    background: transparent;
+    color: var(--forest);
+    border: 1px solid var(--forest);
+    border-radius: 8px;
+}
+.btn-direccion:hover {
+    background: var(--forest);
+}
+.resumen {
+    padding: 22px;
+    position: sticky;
+    top: 92px;
+}
+.btn-confirmar {
+    border-radius: 8px;
+    background: var(--accent);
+}
+.btn-confirmar:hover {
+    background: #b94f2a;
+}
+@media (max-width: 760px) {
+    .contenido-pago {
+        grid-template-columns: 1fr;
+    }
+    .resumen {
+        position: static;
+    }
+    .fila {
+        flex-direction: column;
+        gap: 0;
+    }
+}

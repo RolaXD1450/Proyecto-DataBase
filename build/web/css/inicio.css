@@ -1,0 +1,312 @@
+/* ===========================
+CONFIGURACIÓN GENERAL
+=========================== */
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+body {
+    background:#F8FAFC;
+}
+/* ===========================
+BANNER
+=========================== */
+.banner {
+    width:90%;
+    margin:40px auto;
+    background:linear-gradient(135deg,#22C55E,#16A34A);
+    color:white;
+    border-radius:25px;
+    padding:60px;
+    position:relative;
+    overflow:hidden;
+}
+.banner::after {
+    content:"";
+    position:absolute;
+    right:20px;
+    top:50%;
+    transform:translateY(-50%);
+    width:400px;
+    height:400px;
+    background:url("../img/logo2.png") no-repeat center;
+    background-size:contain;
+    opacity:0.08;
+    pointer-events:none;
+}
+.banner h1 {
+    font-size:42px;
+    margin-bottom:15px;
+}
+.banner p {
+    font-size:20px;
+    margin-bottom:30px;
+}
+.banner input {
+    width:500px;
+    max-width:100%;
+    padding:16px;
+    border:none;
+    border-radius:40px;
+    font-size:16px;
+}
+/* ===========================
+CATEGORÍAS
+=========================== */
+.categorias {
+    width:90%;
+    margin:auto;
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+.categorias button {
+    background:white;
+    border:none;
+    padding:15px 28px;
+    border-radius:35px;
+    cursor:pointer;
+    box-shadow:0 2px 8px rgba(0,0,0,.08);
+    transition:all .3s ease;
+    font-size:16px;
+    font-weight:600;
+}
+.categorias button:hover {
+    background:#22C55E;
+    color:white;
+    transform:translateY(-5px);
+    box-shadow:0 8px 20px rgba(34,197,94,.30);
+}
+/* ===========================
+PRODUCTOS
+=========================== */
+.productos {
+    width:90%;
+    margin:50px auto;
+}
+/*=========================
+PRODUCTOS
+=========================*/
+.productos {
+    width:90%;
+    margin:60px auto;
+}
+.productos h2 {
+    margin-bottom:30px;
+    color:#333;
+}
+.contenedor-productos {
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+}
+.card-producto {
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    transition:.3s;
+}
+.card-producto:hover {
+    transform:translateY(-8px);
+}
+.card-producto img {
+    width:100%;
+    height:220px;
+    object-fit:contain;
+}
+.card-producto h3 {
+    min-height:55px;
+}
+.restaurante {
+    margin-top:8px;
+    color:#666;
+    font-size:15px;
+}
+.detalle {
+    margin-top:6px;
+    color:#666;
+    font-size:14px;
+}
+.precio {
+    margin:20px;
+    color:#22C55E;
+    font-size:22px;
+    font-weight:bold;
+}
+.card-producto button {
+    width:calc(100% - 40px);
+    margin:0 20px 20px;
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    background:#22C55E;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+    transition:.3s;
+}
+.card-producto button:hover {
+    background:#16A34A;
+}
+.info-producto {
+    padding:20px;
+}
+/* ===========================
+BUSQUEDA Y FILTROS (agregado)
+=========================== */
+.form-buscar {
+    display: flex;
+    max-width: 500px;
+}
+.form-buscar input[type="text"] {
+    flex: 1;
+    padding: 14px 18px;
+    border-radius: 12px 0 0 12px;
+    border: none;
+    font-size: 15px;
+    outline: none;
+}
+.form-buscar button {
+    background: #14532D;
+    color: white;
+    border: none;
+    padding: 0 20px;
+    border-radius: 0 12px 12px 0;
+    cursor: pointer;
+    font-size: 16px;
+}
+.form-buscar button:hover {
+    background: #0f3d21;
+}
+.btn-categoria.activo {
+    background: #22C55E !important;
+    color: white !important;
+    font-weight: bold;
+}
+.card-producto.oculto {
+    display: none !important;
+}
+.sin-resultados {
+    text-align: center;
+    color: #64748B;
+    font-size: 16px;
+    padding: 40px 0;
+    width: 100%;
+}
+.oculto {
+    display: none !important;
+}
+/* Inicio: composición editorial, no un panel de tarjetas genéricas. */
+.banner {
+    width: min(1180px, 92%);
+    margin: 34px auto 28px;
+    padding: clamp(34px, 6vw, 68px);
+    border-radius: 16px;
+    background: var(--forest);
+    box-shadow: none;
+}
+.banner::after {
+    right: 5%;
+    opacity: .13;
+    width: 300px;
+    height: 300px;
+}
+.banner h1 {
+    max-width: 620px;
+    font-size: clamp(32px, 4vw, 52px);
+    letter-spacing: -.045em;
+    line-height: 1.03;
+}
+.banner p {
+    max-width: 500px;
+    color: #dfe9de;
+    font-size: 17px;
+    line-height: 1.55;
+}
+.form-buscar {
+    max-width: 530px;
+}
+.form-buscar input[type="text"] {
+    border-radius: 8px 0 0 8px;
+    padding: 15px 17px;
+}
+.form-buscar button {
+    border-radius: 0 8px 8px 0;
+    background: var(--accent);
+}
+.form-buscar button:hover {
+    background: #b94f2a;
+}
+.categorias, .productos {
+    width: min(1180px, 92%);
+}
+.categorias {
+    gap: 9px;
+}
+.categorias button {
+    padding: 9px 15px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    box-shadow: none;
+    color: #4d534a;
+    font-size: 14px;
+}
+.categorias button:hover, .btn-categoria.activo {
+    background: #f2e2cc !important;
+    color: #77401f !important;
+    border-color: #e6bd8a;
+    transform: none;
+    box-shadow: none;
+}
+.productos {
+    margin: 42px auto 68px;
+}
+.productos h2 {
+    color: var(--ink);
+    font-size: 24px;
+    letter-spacing: -.025em;
+}
+.contenedor-productos {
+    grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
+    gap: 18px;
+}
+.card-producto {
+    border: 1px solid var(--line);
+    border-radius: 13px;
+    box-shadow: none;
+}
+.card-producto:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 24px rgba(55, 44, 28, .08);
+}
+.card-producto img {
+    height: 190px;
+    padding: 12px;
+    background: #fbf8f3;
+}
+.info-producto {
+    padding: 17px;
+}
+.card-producto h3 {
+    min-height: auto;
+    font-size: 17px;
+}
+.precio {
+    margin: 16px 0;
+    color: var(--forest);
+    font-size: 19px;
+}
+.card-producto button {
+    width: 100%;
+    margin: 0;
+    border-radius: 0;
+    padding: 13px;
+    background: var(--forest);
+    font-size: 14px;
+}
+.card-producto button:hover {
+    background: var(--forest-dark);
+}

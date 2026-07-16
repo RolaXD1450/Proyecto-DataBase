@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/omost/Downloads/YaGo/src/java/singleton/ConexionBD.java</file>
+            <file>file:/C:/Users/omost/Downloads/YaGo/src/java/state/CuentaActiva.java</file>
+            <file>file:/C:/Users/omost/Downloads/YaGo/src/java/state/EstadoConfirmado.java</file>
+            <file>file:/C:/Users/omost/Downloads/YaGo/src/java/state/EstadoPendiente.java</file>
+            <file>file:/C:/Users/omost/Downloads/YaGo/src/java/state/FabricaEstadoPedido.java</file>
+            <file>file:/C:/Users/omost/Downloads/YaGo/src/java/state/FabricaEstadoCuenta.java</file>
+            <file>file:/C:/Users/omost/Downloads/YaGo/src/java/report/ReporteCompuesto.java</file>
+            <file>file:/C:/Users/omost/Downloads/YaGo/src/java/report/ReporteSimple.java</file>
+            <file>file:/C:/Users/omost/Downloads/YaGo/src/java/proxy/GestionPedidoProxy.java</file>
+            <file>file:/C:/Users/omost/Downloads/YaGo/src/java/proxy/GestionPedidoReal.java</file>
+            <file>file:/C:/Users/omost/Downloads/YaGo/src/java/proxy/GestionPedido.java</file>
+            <file>file:/C:/Users/omost/Downloads/YaGo/src/java/model/Restaurante.java</file>
+            <file>file:/C:/Users/omost/Downloads/YaGo/src/java/memento/EstadoPedidoMemento.java</file>
+            <file>file:/C:/Users/omost/Downloads/YaGo/src/java/memento/CuidadorHistorialPedido.java</file>
+            <file>file:/C:/Users/omost/Downloads/YaGo/src/java/factory/CreadorAdministrador.java</file>
+            <file>file:/C:/Users/omost/Downloads/YaGo/src/java/factory/CreadorCliente.java</file>
+            <file>file:/C:/Users/omost/Downloads/YaGo/src/java/factory/FabricaUsuario.java</file>
+            <file>file:/C:/Users/omost/Downloads/YaGo/src/java/factory/CreadorUsuario.java</file>
+            <file>file:/C:/Users/omost/Downloads/YaGo/src/java/factory/CreadorRepartidor.java</file>
+            <file>file:/C:/Users/omost/Downloads/YaGo/src/java/decorator/CalculoBase.java</file>
+            <file>file:/C:/Users/omost/Downloads/YaGo/src/java/decorator/CargoEnvioDecorador.java</file>
+            <file>file:/C:/Users/omost/Downloads/YaGo/src/java/decorator/DecoradorPedido.java</file>
+            <file>file:/C:/Users/omost/Downloads/YaGo/src/java/decorator/DescuentoCuponDecorador.java</file>
+            <file>file:/C:/Users/omost/Downloads/YaGo/src/java/decorator/CargoServicioDecorador.java</file>
+            <file>file:/C:/Users/omost/Downloads/YaGo/src/java/daoimpl/HistorialPedidoDAOImpl.java</file>
+            <file>file:/C:/Users/omost/Downloads/YaGo/src/java/daoimpl/TipoUsuarioDAOImpl.java</file>
+            <file>file:/C:/Users/omost/Downloads/YaGo/src/java/dao/HistorialPedidoDAO.java</file>
+            <file>file:/C:/Users/omost/Downloads/YaGo/src/java/controller/AgregarDireccionServlet.java</file>
+            <file>file:/C:/Users/omost/Downloads/YaGo/web/admin_pedidos.jsp</file>
+            <file>file:/C:/Users/omost/Downloads/YaGo/web/componentes/header.jsp</file>
+            <file>file:/C:/Users/omost/Downloads/YaGo/web/login.jsp</file>
+            <file>file:/C:/Users/omost/Downloads/YaGo/src/java/controller/AdminPedidosServlet.java</file>
+        </group>
+    </open-files>
+</project-private>

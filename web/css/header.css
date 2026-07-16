@@ -1,0 +1,210 @@
+/*
+Created on : 28 jun. 2026, 10:56:12 p. m.
+Author     : ARIANNA01
+*/
+/* ===========================
+HEADER
+=========================== */
+/* ===========================
+HEADER
+=========================== */
+header {
+    width:100%;
+    height:80px;
+    background:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 60px;
+    box-shadow:0 3px 10px rgba(0,0,0,.08);
+    position:relative;
+    z-index:1000;
+}
+.logo {
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+.logo img {
+    width:55px;
+}
+.logo span {
+    font-size:28px;
+    font-weight:bold;
+    color:#22C55E;
+}
+.logo a {
+    display:flex;
+    align-items:center;
+    gap:12px;
+    text-decoration:none;
+    color:inherit;
+}
+.logo a:hover {
+    text-decoration:none;
+}
+/* ===========================
+MENÚ
+=========================== */
+nav {
+    display:flex;
+    align-items:center;
+    gap:30px;
+}
+nav a {
+    position:relative;
+    text-decoration:none;
+    color:#444;
+    font-weight:600;
+    transition:.3s;
+}
+nav a:hover {
+    color:#22C55E;
+}
+nav a.activo {
+    color:#22C55E;
+}
+nav a.activo i {
+    color:#22C55E;
+}
+nav a.activo::after {
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-10px;
+    width:100%;
+    height:3px;
+    background:#22C55E;
+    border-radius:20px;
+}
+/* ===========================
+MENÚ MI CUENTA
+=========================== */
+.menu-cuenta {
+    position:relative;
+}
+.btn-cuenta {
+    background:none;
+    border:none;
+    cursor:pointer;
+    display:flex;
+    align-items:center;
+    gap:8px;
+    font-size:16px;
+    font-weight:600;
+    color:#444;
+}
+.btn-cuenta:hover {
+    color:#22C55E;
+}
+.dropdown {
+    display:none;
+    position:absolute;
+    top:45px;
+    right:0;
+    width:220px;
+    background:white;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+    overflow:hidden;
+    z-index:2000;
+}
+.mostrar {
+    display:block;
+}
+.dropdown a {
+    display:flex;
+    align-items:center;
+    gap:12px;
+    padding:15px 20px;
+    text-decoration:none;
+    color:#444;
+    transition:.3s;
+}
+.dropdown a:hover {
+    background:#F3F4F6;
+    color:#22C55E;
+}
+/* Sistema visual compartido: cálido, sobrio y fácil de leer. */
+:root {
+    --ink: #252820;
+    --muted: #6c7068;
+    --forest: #284c3a;
+    --forest-dark: #1d3a2c;
+    --accent: #d96236;
+    --paper: #fffdf9;
+    --canvas: #f6f3ed;
+    --line: #e5ded4;
+}
+body {
+    background: var(--canvas);
+    color: var(--ink);
+    font-family: Inter, "Segoe UI", Arial, sans-serif;
+}
+header {
+    height: 72px;
+    padding: 0 clamp(20px, 5vw, 72px);
+    background: rgba(255, 253, 249, .96);
+    border-bottom: 1px solid var(--line);
+    box-shadow: none;
+    position: sticky;
+    top: 0;
+}
+.logo {
+    gap: 10px;
+}
+.logo img {
+    width: 42px;
+}
+.logo span {
+    color: var(--forest);
+    font-size: 23px;
+    letter-spacing: -.04em;
+}
+nav {
+    gap: clamp(14px, 2.5vw, 30px);
+}
+nav a, .btn-cuenta {
+    color: #51554d;
+    font-size: 14px;
+}
+nav a:hover, nav a.activo, .btn-cuenta:hover {
+    color: var(--forest);
+}
+nav a.activo::after {
+    bottom: -25px;
+    height: 2px;
+    background: var(--accent);
+}
+.dropdown {
+    top: 42px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    box-shadow: 0 14px 30px rgba(45, 37, 26, .12);
+}
+.dropdown a:hover {
+    background: #f7f1e8;
+    color: var(--forest);
+}
+@media (max-width: 720px) {
+    header {
+        height: auto;
+        min-height: 64px;
+        padding: 10px 18px;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    nav {
+        order: 3;
+        width: 100%;
+        justify-content: space-between;
+        gap: 8px;
+        overflow-x: auto;
+    }
+    nav a {
+        white-space: nowrap;
+    }
+    nav a.activo::after {
+        bottom: -5px;
+    }
+}

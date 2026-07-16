@@ -1,0 +1,214 @@
+/*
+Created on : 28 jun. 2026, 4:23:32 p. m.
+Author     : ARIANNA01
+*/
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+body {
+    background:#F8FAFC;
+}
+/* CONTENIDO */
+.contenedor {
+    width:90%;
+    margin:60px auto;
+}
+.sin-pedidos {
+    background:white;
+    border-radius:25px;
+    padding:70px;
+    text-align:center;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+.sin-pedidos i {
+    font-size:70px;
+    color:#22C55E;
+    margin-bottom:20px;
+}
+.sin-pedidos h2 {
+    margin-bottom:15px;
+    color:#333;
+}
+.sin-pedidos p {
+    color:#777;
+    margin-bottom:30px;
+}
+.btn-explorar {
+    display:inline-block;
+    background:#22C55E;
+    color:white;
+    text-decoration:none;
+    padding:15px 35px;
+    border-radius:12px;
+    transition:.3s;
+}
+.btn-explorar:hover {
+    background:#16A34A;
+}
+.logo a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: inherit;
+}
+.logo a:hover {
+    text-decoration: none;
+}
+/* BANNER DE EXITO (pedido recien confirmado) */
+.banner-exito {
+    display:flex;
+    align-items:center;
+    gap:12px;
+    background:#DCFCE7;
+    color:#15803D;
+    border:1px solid #86EFAC;
+    border-radius:14px;
+    padding:16px 22px;
+    margin-bottom:25px;
+    font-weight:600;
+}
+.banner-exito i {
+    font-size:22px;
+}
+/* TITULO Y LISTA DE PEDIDOS */
+.titulo-pedidos {
+    color:#14532D;
+    margin-bottom:20px;
+}
+.lista-pedidos {
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+}
+/* TARJETA DE CADA PEDIDO */
+.card-pedido {
+    background:white;
+    border-radius:18px;
+    padding:22px 25px;
+    box-shadow:0 4px 14px rgba(0,0,0,.06);
+    border:1px solid #EEF2F6;
+}
+.cabecera-pedido {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:10px;
+    padding-bottom:14px;
+    margin-bottom:14px;
+    border-bottom:1px dashed #E2E8F0;
+}
+.cabecera-pedido strong {
+    color:#14532D;
+    font-size:16px;
+}
+.cabecera-pedido .fecha {
+    display:block;
+    color:#94A3B8;
+    font-size:13px;
+    margin-top:2px;
+}
+/* BADGE DE ESTADO, un color por estado (1 al 5) */
+.badge-estado {
+    padding:6px 16px;
+    border-radius:20px;
+    font-size:13px;
+    font-weight:600;
+    white-space:nowrap;
+}
+.badge-estado.estado-1 {
+    background:#FEF3C7;
+    color:#92400E;
+}
+/* Pendiente */
+.badge-estado.estado-2 {
+    background:#E0F2FE;
+    color:#0369A1;
+}
+/* Confirmado */
+.badge-estado.estado-3 {
+    background:#DBEAFE;
+    color:#1D4ED8;
+}
+/* Preparando */
+.badge-estado.estado-4 {
+    background:#FDE68A;
+    color:#92400E;
+}
+/* Listo para recoger */
+.badge-estado.estado-5 {
+    background:#EDE9FE;
+    color:#6D28D9;
+}
+/* En camino */
+.badge-estado.estado-6 {
+    background:#DCFCE7;
+    color:#15803D;
+}
+/* Entregado */
+.badge-estado.estado-7 {
+    background:#FEE2E2;
+    color:#B91C1C;
+}
+/* Cancelado */
+/* DETALLE DE PRODUCTOS DENTRO DE LA TARJETA */
+.detalle-pedido {
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+    margin-bottom:14px;
+}
+.item-detalle {
+    display:flex;
+    justify-content:space-between;
+    color:#334155;
+    font-size:14px;
+}
+/* PIE DE LA TARJETA */
+.pie-pedido {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:10px;
+    padding-top:14px;
+    border-top:1px dashed #E2E8F0;
+    color:#64748B;
+    font-size:14px;
+}
+.pie-pedido strong {
+    color:#14532D;
+    font-size:16px;
+}
+.contenedor {
+    width: min(940px, 92%);
+    margin: 38px auto 62px;
+}
+.titulo-pedidos {
+    color: var(--ink);
+    font-size: 28px;
+    letter-spacing: -.03em;
+}
+.card-pedido, .sin-pedidos {
+    border: 1px solid var(--line);
+    border-radius: 13px;
+    box-shadow: none;
+    background: var(--paper);
+}
+.card-pedido {
+    padding: 20px 22px;
+}
+.cabecera-pedido strong, .pie-pedido strong {
+    color: var(--forest);
+}
+.btn-explorar {
+    background: var(--accent);
+    border-radius: 8px;
+}
+.btn-explorar:hover {
+    background: #b94f2a;
+}

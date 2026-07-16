@@ -1,0 +1,271 @@
+/* Estilos del panel de administracion (comparte header.css) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+body {
+    background: #F8FAFC;
+}
+.contenedor-admin {
+    width: 92%;
+    max-width: 1200px;
+    margin: 30px auto 60px;
+}
+.tabs-admin {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+.tabs-admin a {
+    padding: 10px 18px;
+    border-radius: 10px;
+    background: white;
+    color: #14532D;
+    text-decoration: none;
+    font-weight: 600;
+    border: 1px solid #E2E8F0;
+}
+.tabs-admin a.activo,
+.tabs-admin a:hover {
+    background: #22C55E;
+    color: white;
+    border-color: #22C55E;
+}
+h1.titulo-admin {
+    color: #14532D;
+    margin-bottom: 20px;
+}
+/* ---- Reporte / Composite ---- */
+.grupo-reporte {
+    margin-bottom: 30px;
+}
+.grupo-reporte h3 {
+    color: #334155;
+    margin-bottom: 12px;
+}
+.grid-metricas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+.tarjeta-metrica {
+    background: white;
+    border-radius: 14px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+.tarjeta-metrica i {
+    font-size: 26px;
+    color: #22C55E;
+}
+.tarjeta-metrica .valor {
+    display: block;
+    font-size: 22px;
+    font-weight: bold;
+    color: #14532D;
+}
+.tarjeta-metrica .titulo {
+    display: block;
+    font-size: 13px;
+    color: #64748B;
+}
+/* ---- Tablas ---- */
+.tabla-admin {
+    width: 100%;
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    border-collapse: collapse;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+.tabla-admin th, .tabla-admin td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #F1F5F9;
+    font-size: 14px;
+}
+.tabla-admin th {
+    background: #14532D;
+    color: white;
+}
+.badge {
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+.badge.activo, .badge.completado {
+    background: #DCFCE7;
+    color: #15803D;
+}
+.badge.bloqueado {
+    background: #FEE2E2;
+    color: #B91C1C;
+}
+.btn-accion {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    color: white;
+}
+.btn-bloquear {
+    background: #EF4444;
+}
+.btn-desbloquear {
+    background: #22C55E;
+}
+.btn-eliminar-admin {
+    background: #94A3B8;
+}
+.panel-formulario {
+    background: white;
+    border-radius: 14px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+.panel-formulario h2 {
+    margin-bottom: 15px;
+    color: #14532D;
+    font-size: 18px;
+}
+.fila-formulario {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 12px;
+    margin-bottom: 12px;
+}
+.fila-formulario input,
+.fila-formulario select {
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #CBD5E1;
+    font-size: 14px;
+}
+.btn-guardar {
+    background: #22C55E;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.btn-guardar:hover {
+    background: #16A34A;
+}
+.select-inline {
+    padding: 6px 8px;
+    border-radius: 8px;
+    border: 1px solid #CBD5E1;
+}
+.tabla-scroll {
+    overflow-x: auto;
+}
+.historial-caja {
+    background: white;
+    border-radius: 14px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+.filtros-admin {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+.filtros-admin a {
+    padding: 8px 14px;
+    background: white;
+    border: 1px solid #E2E8F0;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #334155;
+    font-size: 14px;
+}
+.filtros-admin a.activo {
+    background: #14532D;
+    color: white;
+}
+.contenedor-admin {
+    width: min(1240px, 92%);
+    margin-top: 34px;
+}
+.tabs-admin {
+    gap: 6px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--line);
+}
+.tabs-admin a {
+    padding: 8px 12px;
+    border: 0;
+    background: transparent;
+    color: var(--muted);
+    border-radius: 7px;
+    font-size: 14px;
+}
+.tabs-admin a.activo, .tabs-admin a:hover {
+    background: #e4eee2;
+    color: var(--forest);
+}
+h1.titulo-admin {
+    color: var(--ink);
+    font-size: 28px;
+    letter-spacing: -.03em;
+}
+.panel-formulario, .tarjeta-metrica, .historial-caja, .tabla-admin {
+    border: 1px solid var(--line);
+    box-shadow: none;
+    background: var(--paper);
+}
+.panel-formulario {
+    border-radius: 12px;
+}
+.tarjeta-metrica {
+    border-radius: 11px;
+}
+.tarjeta-metrica i, .tarjeta-metrica .valor {
+    color: var(--forest);
+}
+.tabla-admin {
+    border-radius: 11px;
+}
+.tabla-admin th {
+    background: #f0ede6;
+    color: #4a4d46;
+    font-size: 12px;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+}
+.tabla-admin tr:hover td {
+    background: #fffcf7;
+}
+.btn-guardar, .btn-desbloquear {
+    background: var(--forest);
+    border-radius: 7px;
+}
+.btn-guardar:hover {
+    background: var(--forest-dark);
+}
+.btn-bloquear {
+    background: #ba4c34;
+}
+.btn-eliminar-admin {
+    background: #74766f;
+}
+.filtros-admin a {
+    border-color: var(--line);
+    border-radius: 999px;
+    color: var(--muted);
+}
+.filtros-admin a.activo {
+    background: var(--forest);
+}

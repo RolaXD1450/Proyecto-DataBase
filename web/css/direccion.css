@@ -1,0 +1,124 @@
+/* ===========================
+GENERAL
+=========================== */
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+body {
+    background:#F8FAFC;
+}
+/* ===========================
+CONTENEDOR
+=========================== */
+.contenedor {
+    width:90%;
+    max-width:700px;
+    margin:40px auto;
+}
+h1 {
+    color:#333;
+    margin-bottom:30px;
+}
+/* ===========================
+TARJETA
+=========================== */
+.card-direccion {
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+/* ===========================
+FORMULARIO
+=========================== */
+.grupo {
+    display:flex;
+    flex-direction:column;
+    margin-bottom:22px;
+}
+.grupo label {
+    margin-bottom:8px;
+    font-weight:600;
+    color:#444;
+}
+.grupo input,
+.grupo select,
+.grupo textarea {
+    width:100%;
+    padding:14px;
+    border:1px solid #DDD;
+    border-radius:12px;
+    font-size:15px;
+    transition:.3s;
+}
+.grupo input:focus,
+.grupo select:focus,
+.grupo textarea:focus {
+    outline:none;
+    border-color:#22C55E;
+    box-shadow:0 0 8px rgba(34,197,94,.25);
+}
+.grupo textarea {
+    resize:none;
+}
+/* ===========================
+BOTÓN
+=========================== */
+button {
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:12px;
+    background:#22C55E;
+    color:white;
+    font-size:17px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+.btn-guardar:hover {
+    background:#16A34A;
+}
+.btn-volver {
+    display:inline-block;
+    margin-bottom:25px;
+    text-decoration:none;
+    color:#22C55E;
+    font-weight:bold;
+    font-size:16px;
+}
+.btn-volver:hover {
+    color:#16A34A;
+}
+.contenedor {
+    width: min(700px, 92%);
+    margin: 38px auto 62px;
+}
+.card-direccion {
+    padding: 30px;
+    border: 1px solid var(--line);
+    border-radius: 13px;
+    box-shadow: none;
+    background: var(--paper);
+}
+.grupo input, .grupo select, .grupo textarea {
+    border-color: #d9d4cb;
+    border-radius: 8px;
+}
+.grupo input:focus, .grupo select:focus, .grupo textarea:focus {
+    border-color: var(--forest);
+    box-shadow: 0 0 0 3px rgba(40, 76, 58, .12);
+}
+button {
+    background: var(--accent);
+    border-radius: 8px;
+}
+.btn-guardar:hover {
+    background: #b94f2a;
+}
+.btn-volver {
+    color: var(--forest);
+}
